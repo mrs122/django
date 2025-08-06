@@ -1,0 +1,35 @@
+form{
+    background-color: #333333;
+    margin: 150px auto;
+    width: 400px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 25px;
+    color: darkgrey;
+}
+form input{
+
+    text-align: center;
+    width: 300px;
+    height: 35px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+}
+form button{
+    width: 200px;
+    height: 35px;
+    border: 2px solid transparent;
+    background: goldenrod;
+    border-radius: 5px;
+}
+form button:hover{
+    background: darkgray;
+}
+body{
+    background-color: #ffce9c;
+}
+.navbar a:hover{
+    background-color: #ffce9c;
+    border-radius: 10px;
+    color: aliceblue;
+}

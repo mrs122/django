@@ -1,0 +1,32 @@
+{%extends 'base.html'%}
+{% block title%}
+{%load static%}
+register
+{%endblock%}
+{%block css%}
+<link rel="stylesheet" href="{%static 'accounts/login.css'%}">
+{%endblock%}
+{% block body%}
+<h1>register</h1>
+<table>
+    <tr>
+        <th>user :{{profile.user.username}}</th>
+    </tr>
+    <tr>
+        <th>name :{{profile.user.first_name}}</th>
+    </tr>
+    <tr>
+        <th>lastname :{{profile.user.last_name}}</th>
+    </tr>
+    <tr>
+        <th>email :{{profile.user.email}}</th>
+    </tr>
+    <tr>
+        <th>phone :{{profile.phone}}</th>
+    </tr>
+    <tr>
+        <th>address :{{profile.address}}</th>
+    </tr>
+</table>
+<a href="{%url 'accounts:update'%}">update profile</a>
+{%endblock%}

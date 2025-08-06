@@ -1,0 +1,32 @@
+
+body{
+    background-color: #ffce9c;
+}
+.navbar a:hover{
+    background-color: #ffce9c;
+    border-radius: 10px;
+    color: aliceblue;
+}
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #FFCE9CFF;
+    color: white;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+td {
+    color: #555;
+}
